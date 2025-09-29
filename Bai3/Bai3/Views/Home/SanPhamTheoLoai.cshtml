@@ -1,0 +1,42 @@
+﻿@model IEnumerable<Bai3.Models.SanPham>
+
+@{
+    ViewData["Title"] = "Danh sách sản phẩm";
+}
+
+<div style="width: 200px; float: left; border: 1px solid black; padding: 10px;">
+    <h4>Loại sản phẩm</h4>
+    <ul style="list-style: none; padding: 0;">
+        <li><a asp-action="Index">Quay lại danh sách loại</a></li>
+    </ul>
+</div>
+
+<div style="margin-left: 220px;">
+    <h2>Danh sách sản phẩm</h2>
+
+    <table border="1" cellpadding="5" cellspacing="0" style="border-collapse: collapse; width: 80%;">
+        <thead style="background-color: #ddd;">
+            <tr>
+                <th>Mã SP</th>
+                <th>Tên SP</th>
+                <th>Hình ảnh</th>
+                <th>Giá</th>
+                <th>Mô tả</th>
+                <th>Mã loại</th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var sp in Model)
+            {
+                <tr>
+                    <td>@sp.MaSanPham</td>
+                    <td>@sp.TenSanPham</td>
+                    <td><img src="~/images/@sp.HinhAnh" width="80" height="50" /></td>
+                    <td>@string.Format("{0:0,0}", sp.Gia)</td>
+                    <td>@sp.MoTa</td>
+                    <td>@sp.MaLoai</td>
+                </tr>
+            }
+        </tbody>
+    </table>
+</div>

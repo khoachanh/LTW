@@ -1,0 +1,25 @@
+﻿@model IEnumerable<Bai2.Models.PhongBan>
+
+<h2>Danh sách phòng ban</h2>
+<table class="table table-bordered">
+    <thead>
+        <tr>
+            <th>Mã Phòng</th>
+            <th>Tên Phòng</th>
+            <th>Chức năng</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var pb in Model)
+        {
+            <tr>
+                <td>@pb.MaPhong</td>
+                <td>@pb.TenPhong</td>
+                <td>
+                    @Html.ActionLink("Xem chi tiết", "Details", new { id = pb.MaPhong }) |
+                    @Html.ActionLink("Xem nhân viên", "ListNhanVien", new { id = pb.MaPhong })
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>

@@ -1,0 +1,23 @@
+﻿@model IEnumerable<Bai3.Models.Loai>
+
+@{
+    ViewData["Title"] = "Danh sách loại";
+}
+
+<h2>Danh sách loại</h2>
+
+<div style="width: 200px; float: left; border: 1px solid black; padding: 10px;">
+    <h4>Loại sản phẩm</h4>
+    <ul style="list-style: none; padding: 0;">
+        @foreach (var item in Model)
+        {
+            <li style="margin: 5px 0;">
+                <a asp-action="SanPhamTheoLoai" asp-route-id="@item.MaLoai">@item.TenLoai</a>
+            </li>
+        }
+    </ul>
+</div>
+
+<div style="margin-left: 220px;">
+    <h4>Chọn một loại để xem sản phẩm</h4>
+</div>

@@ -1,0 +1,28 @@
+﻿@model IEnumerable<Bai2.Models.NhanVien>
+
+<h2>Danh sách nhân viên theo phòng ban</h2>
+<p><strong>PHÒNG:</strong> @ViewBag.TenPhong</p>
+
+<table class="table table-striped table-hover">
+    <thead>
+        <tr>
+            <th>Mã NV</th>
+            <th>Họ Tên</th>
+            <th>Giới tính</th>
+            <th>Thành Phố</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var nv in Model)
+        {
+            <tr>
+                <td>@nv.MaNV</td>
+                <td>@nv.HoTen</td>
+                <td>@nv.GioiTinh</td>
+                <td>@nv.ThanhPho</td>
+            </tr>
+        }
+    </tbody>
+</table>
+
+<p>@Html.ActionLink("Back to Departments List", "Index")</p>
