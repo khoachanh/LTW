@@ -1,0 +1,133 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\ch\u00E1nh\\l\u1EADp tr\u00ECnh web\\Khoachanh-2001230076-tuan5\\Bai3\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B1434AEC-48AA-40F1-A3CD-D3F3777153FF}|Bai3\\Bai3.csproj|c:\\ch\u00E1nh\\l\u1EADp tr\u00ECnh web\\khoachanh-2001230076-tuan5\\bai3\\bai3\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{B1434AEC-48AA-40F1-A3CD-D3F3777153FF}|Bai3\\Bai3.csproj|solutionrelative:bai3\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B1434AEC-48AA-40F1-A3CD-D3F3777153FF}|Bai3\\Bai3.csproj|c:\\ch\u00E1nh\\l\u1EADp tr\u00ECnh web\\khoachanh-2001230076-tuan5\\bai3\\bai3\\views\\home\\sanphamtheoloai.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B1434AEC-48AA-40F1-A3CD-D3F3777153FF}|Bai3\\Bai3.csproj|solutionrelative:bai3\\views\\home\\sanphamtheoloai.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B1434AEC-48AA-40F1-A3CD-D3F3777153FF}|Bai3\\Bai3.csproj|c:\\ch\u00E1nh\\l\u1EADp tr\u00ECnh web\\khoachanh-2001230076-tuan5\\bai3\\bai3\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B1434AEC-48AA-40F1-A3CD-D3F3777153FF}|Bai3\\Bai3.csproj|solutionrelative:bai3\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B1434AEC-48AA-40F1-A3CD-D3F3777153FF}|Bai3\\Bai3.csproj|c:\\ch\u00E1nh\\l\u1EADp tr\u00ECnh web\\khoachanh-2001230076-tuan5\\bai3\\bai3\\models\\sanpham.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B1434AEC-48AA-40F1-A3CD-D3F3777153FF}|Bai3\\Bai3.csproj|solutionrelative:bai3\\models\\sanpham.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B1434AEC-48AA-40F1-A3CD-D3F3777153FF}|Bai3\\Bai3.csproj|c:\\ch\u00E1nh\\l\u1EADp tr\u00ECnh web\\khoachanh-2001230076-tuan5\\bai3\\bai3\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B1434AEC-48AA-40F1-A3CD-D3F3777153FF}|Bai3\\Bai3.csproj|solutionrelative:bai3\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B1434AEC-48AA-40F1-A3CD-D3F3777153FF}|Bai3\\Bai3.csproj|c:\\ch\u00E1nh\\l\u1EADp tr\u00ECnh web\\khoachanh-2001230076-tuan5\\bai3\\bai3\\models\\loai.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B1434AEC-48AA-40F1-A3CD-D3F3777153FF}|Bai3\\Bai3.csproj|solutionrelative:bai3\\models\\loai.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B1434AEC-48AA-40F1-A3CD-D3F3777153FF}|Bai3\\Bai3.csproj|c:\\ch\u00E1nh\\l\u1EADp tr\u00ECnh web\\khoachanh-2001230076-tuan5\\bai3\\bai3\\models\\mydbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B1434AEC-48AA-40F1-A3CD-D3F3777153FF}|Bai3\\Bai3.csproj|solutionrelative:bai3\\models\\mydbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\ch\u00E1nh\\l\u1EADp tr\u00ECnh web\\Khoachanh-2001230076-tuan5\\Bai3\\Bai3\\appsettings.json",
+              "RelativeDocumentMoniker": "Bai3\\appsettings.json",
+              "ToolTip": "C:\\ch\u00E1nh\\l\u1EADp tr\u00ECnh web\\Khoachanh-2001230076-tuan5\\Bai3\\Bai3\\appsettings.json",
+              "RelativeToolTip": "Bai3\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAABwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-09-27T11:18:54.649Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\ch\u00E1nh\\l\u1EADp tr\u00ECnh web\\Khoachanh-2001230076-tuan5\\Bai3\\Bai3\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "Bai3\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\ch\u00E1nh\\l\u1EADp tr\u00ECnh web\\Khoachanh-2001230076-tuan5\\Bai3\\Bai3\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "Bai3\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-27T11:17:18.509Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "SanPhamTheoLoai.cshtml",
+              "DocumentMoniker": "C:\\ch\u00E1nh\\l\u1EADp tr\u00ECnh web\\Khoachanh-2001230076-tuan5\\Bai3\\Bai3\\Views\\Home\\SanPhamTheoLoai.cshtml",
+              "RelativeDocumentMoniker": "Bai3\\Views\\Home\\SanPhamTheoLoai.cshtml",
+              "ToolTip": "C:\\ch\u00E1nh\\l\u1EADp tr\u00ECnh web\\Khoachanh-2001230076-tuan5\\Bai3\\Bai3\\Views\\Home\\SanPhamTheoLoai.cshtml",
+              "RelativeToolTip": "Bai3\\Views\\Home\\SanPhamTheoLoai.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-27T11:17:00.907Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\ch\u00E1nh\\l\u1EADp tr\u00ECnh web\\Khoachanh-2001230076-tuan5\\Bai3\\Bai3\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "Bai3\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\ch\u00E1nh\\l\u1EADp tr\u00ECnh web\\Khoachanh-2001230076-tuan5\\Bai3\\Bai3\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "Bai3\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAgwBcAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-27T11:15:04.725Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "SanPham.cs",
+              "DocumentMoniker": "C:\\ch\u00E1nh\\l\u1EADp tr\u00ECnh web\\Khoachanh-2001230076-tuan5\\Bai3\\Bai3\\Models\\SanPham.cs",
+              "RelativeDocumentMoniker": "Bai3\\Models\\SanPham.cs",
+              "ToolTip": "C:\\ch\u00E1nh\\l\u1EADp tr\u00ECnh web\\Khoachanh-2001230076-tuan5\\Bai3\\Bai3\\Models\\SanPham.cs",
+              "RelativeToolTip": "Bai3\\Models\\SanPham.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABAAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-27T11:14:36.1Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "MyDbContext.cs",
+              "DocumentMoniker": "C:\\ch\u00E1nh\\l\u1EADp tr\u00ECnh web\\Khoachanh-2001230076-tuan5\\Bai3\\Bai3\\Models\\MyDbContext.cs",
+              "RelativeDocumentMoniker": "Bai3\\Models\\MyDbContext.cs",
+              "ToolTip": "C:\\ch\u00E1nh\\l\u1EADp tr\u00ECnh web\\Khoachanh-2001230076-tuan5\\Bai3\\Bai3\\Models\\MyDbContext.cs",
+              "RelativeToolTip": "Bai3\\Models\\MyDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-27T11:14:18.755Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Loai.cs",
+              "DocumentMoniker": "C:\\ch\u00E1nh\\l\u1EADp tr\u00ECnh web\\Khoachanh-2001230076-tuan5\\Bai3\\Bai3\\Models\\Loai.cs",
+              "RelativeDocumentMoniker": "Bai3\\Models\\Loai.cs",
+              "ToolTip": "C:\\ch\u00E1nh\\l\u1EADp tr\u00ECnh web\\Khoachanh-2001230076-tuan5\\Bai3\\Bai3\\Models\\Loai.cs",
+              "RelativeToolTip": "Bai3\\Models\\Loai.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-27T11:13:47.117Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
