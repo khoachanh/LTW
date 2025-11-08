@@ -1,0 +1,44 @@
+﻿@model bai9.Models.KhachHang
+@{
+    ViewBag.Title = "Đăng ký thành viên";
+}
+
+<div class="container mt-4">
+    <h3 class="text-primary mb-3">ĐĂNG KÝ THÀNH VIÊN</h3>
+
+    @using (Html.BeginForm())
+    {
+        <div class="form-group">
+            <label>Họ tên</label>
+            @Html.TextBoxFor(m => m.HoTen, new { @class = "form-control" })
+        </div>
+
+        <div class="form-group">
+            <label>Tài khoản</label>
+            @Html.TextBoxFor(m => m.TaiKhoan, new { @class = "form-control" })
+        </div>
+
+        <div class="form-group">
+            <label>Mật khẩu</label>
+            @Html.PasswordFor(m => m.MatKhau, new { @class = "form-control" })
+        </div>
+
+        <div class="form-group">
+            <label>Email</label>
+            @Html.TextBoxFor(m => m.Email, new { @class = "form-control" })
+        </div>
+
+        <div class="form-group">
+            <label>Điện thoại</label>
+            @Html.TextBoxFor(m => m.DienThoai, new { @class = "form-control" })
+        </div>
+
+        <div class="form-group">
+            <label>Địa chỉ</label>
+            @Html.TextAreaFor(m => m.DiaChi, new { @class = "form-control" })
+        </div>
+
+        <button type="submit" class="btn btn-success mt-3">Đăng ký</button>
+        <span class="text-danger">@ViewBag.ThongBao</span>
+    }
+</div>

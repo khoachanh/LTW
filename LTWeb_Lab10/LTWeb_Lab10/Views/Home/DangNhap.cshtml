@@ -1,0 +1,44 @@
+﻿
+@{
+    ViewBag.Title = "DangNhap";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+<div class="container mt-5" style="max-width: 450px;">
+    <div class="card shadow-sm border-0">
+        <div class="card-header bg-primary text-white text-center">
+            <h4>Đăng nhập tài khoản</h4>
+        </div>
+        <div class="card-body">
+            <form method="post" action="@Url.Action("DangNhap", "Home")">
+                <div class="mb-3">
+                    <label for="tenDangNhap" class="form-label">Tên đăng nhập</label>
+                    <input type="text" class="form-control" id="tenDangNhap" name="tenDangNhap"
+                           placeholder="Nhập tên đăng nhập..." required />
+                </div>
+
+                <div class="mb-3">
+                    <label for="matKhau" class="form-label">Mật khẩu</label>
+                    <input type="password" class="form-control" id="matKhau" name="matKhau"
+                           placeholder="Nhập mật khẩu..." required />
+                </div>
+
+                @if (ViewBag.ThongBao != null)
+                {
+                    <div class="alert alert-danger text-center">
+                        @ViewBag.ThongBao
+                    </div>
+                }
+
+                <div class="d-grid mt-3">
+                    <button type="submit" class="btn btn-primary">Đăng nhập</button>
+                </div>
+            </form>
+        </div>
+
+        <div class="card-footer text-center">
+            <small class="text-muted">
+                Chưa có tài khoản? <a href="#">Đăng ký ngay</a>
+            </small>
+        </div>
+    </div>
+</div>

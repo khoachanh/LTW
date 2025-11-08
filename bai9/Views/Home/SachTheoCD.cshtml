@@ -1,0 +1,14 @@
+﻿@model List<bai9.Models.Sach>
+
+<h3 class="text-success">SÁCH THEO CHỦ ĐỀ: @ViewBag.ChuDe</h3>
+<div class="row">
+    @foreach (var s in Model)
+    {
+        <div class="col-md-3 text-center" style="margin-bottom:20px">
+            <img src="~/Content/images/@s.AnhBia" width="120" height="160" /><br />
+            <strong>@s.TenSach</strong><br />
+            Giá: @String.Format("{0:0,0}", s.DonGia) VNĐ<br />
+            @Html.ActionLink("Xem chi tiết", "ChiTiet", "Home", new { id = s.MaSach }, new { @class = "btn btn-warning btn-sm" })
+        </div>
+    }
+</div>

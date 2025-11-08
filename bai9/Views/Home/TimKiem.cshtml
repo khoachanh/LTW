@@ -1,0 +1,60 @@
+﻿@model List<bai9.Models.Sach>
+@{
+    ViewBag.Title = "Tìm kiếm nâng cao";
+}
+
+<div class="container mt-4">
+    <h3 class="text-primary mb-4">TÌM KIẾM SÁCH</h3>
+
+    <!-- Form tìm kiếm -->
+    @using (Html.BeginForm("TimKiem", "Home", FormMethod.Get))
+    {
+        <div class="row mb-3">
+            <div class="col-md-4">
+                <label><b>Tên sản phẩm:</b></label>
+                @Html.TextBox("TuKhoa", null, new { @class = "form-control", placeholder = "Nhập tên sách..." })
+            </div>
+
+            <div class="col-md-3">
+                <label><b>Giá từ:</b></label>
+                @Html.TextBox("GiaTu", null, new { @class = "form-control", type = "number", step = "1000" })
+            </div>
+
+            <div class="col-md-3">
+                <label><b>Giá đến:</b></label>
+                @Html.TextBox("GiaDen", null, new { @class = "form-control", type = "number", step = "1000" })
+            </div>
+
+            <div class="col-md-2">
+                <label>&nbsp;</label>
+                <button type="submit" class="btn btn-primary w-100">Tìm kiếm</button>
+            </div>
+        </div>
+    }
+
+    <!-- Kết quả -->
+    <h5 class="text-success mb-3">Kết quả tìm thấy: @Model.Count sách</h5>
+
+    <div class="row">
+        @if (Model.Any())
+        {
+            foreach (var item in Model)
+            {
+                <div class="col-md-3 text-center mb-4">
+                    <div class="card shadow-sm">
+                        <img src="~/Content/images/@item.AnhBia" class="card-img-top" height="220" />
+                        <div class="card-body">
+                            <h6 class="card-title">@item.TenSach</h6>
+                            <p>Giá: <b>@String.Format("{0:0,0}", item.DonGia) VNĐ</b></p>
+                            @Html.ActionLink("Xem chi tiết", "ChiTiet", new { id = item.MaSach }, new { @class = "btn btn-warning btn-sm" })
+                        </div>
+                    </div>
+                </div>
+            }
+        }
+        else
+        {
+            <p class="text-muted">Không tìm thấy sách nào phù hợp.</p>
+        }
+    </div>
+</div>

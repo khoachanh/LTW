@@ -1,0 +1,9 @@
+﻿@model IEnumerable<bai9.Models.ChuDe>
+<ul class="list-group">
+    @foreach (var cd in Model)
+    {
+        <li class="list-group-item">
+            @Html.ActionLink(cd.TenChuDe, "SachTheoCD", "Home", new { MaCD = cd.MaCD }, null)
+        </li>
+    }
+</ul>

@@ -1,0 +1,90 @@
+﻿@using LTWeb_Lab10.Models
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>@ViewBag.Title - Cửa hàng Sách Online</title>
+    @Styles.Render("~/Content/css")
+    @Scripts.Render("~/bundles/modernizr")
+</head>
+<body>
+    <nav class="navbar navbar-expand-sm navbar-dark bg-dark">
+        <div class="container">
+            @Html.ActionLink("BookStore", "Index", "Home", new { area = "" }, new { @class = "navbar-brand" })
+
+            <button type="button" class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                    aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse d-sm-inline-flex justify-content-between" id="navbarNav">
+                <ul class="navbar-nav flex-grow-1">
+                    <li class="nav-item">
+                        @Html.ActionLink("Trang chủ", "Index", "Home", new { area = "" }, new { @class = "nav-link" })
+                    </li>
+                    <li class="nav-item">
+                        @Html.ActionLink("Giới thiệu", "About", "Home", new { area = "" }, new { @class = "nav-link" })
+                    </li>
+                    <li class="nav-item">
+                        @Html.ActionLink("Liên hệ", "Contact", "Home", new { area = "" }, new { @class = "nav-link" })
+                    </li>
+                </ul>
+                <form class="d-flex me-3" action="@Url.Action("TimKiem", "Home")" method="get">
+                    <input class="form-control me-2" type="search" name="keyword" placeholder="Tìm sách..." aria-label="Search">
+                    <button class="btn btn-outline-light" type="submit">Tìm</button>
+                </form>
+                <li class="nav-item me-3">
+                    <a class="nav-link text-light position-relative" href="@Url.Action("XemGioHang", "Home")">
+                        <i class="bi bi-cart4" style="font-size: 1.3rem;"></i>
+                        Giỏ hàng
+                        @if (Session["gh"] != null)
+                        {
+                            var gio = Session["gh"] as LTWeb_Lab10.Models.GioHang;
+                            if (gio.lst.Count > 0)
+                            {
+                                <span class="badge bg-danger position-absolute top-0 start-100 translate-middle">
+                                    @gio.TongSLHang()
+                                </span>
+                            }
+                        }
+                    </a>
+                </li>
+
+                <ul class="navbar-nav">
+                    @if (Session["KhachHang"] != null)
+                    {
+                        var kh = Session["KhachHang"] as tblKhachHang;
+                        <li class="nav-item">
+                            <span class="navbar-text text-light me-3">
+                                Xin chào, <b>@kh.TenKH</b>
+                            </span>
+                        </li>
+                        <li class="nav-item">
+                            @Html.ActionLink("Đăng xuất", "DangXuat", "Home", null, new { @class = "nav-link text-danger" })
+                        </li>
+                    }
+                    else
+                    {
+                        <li class="nav-item">
+                            @Html.ActionLink("Đăng nhập", "DangNhap", "Home", null, new { @class = "nav-link text-light" })
+                        </li>
+                    }
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container body-content mt-3">
+        @RenderBody()
+        <hr />
+        <footer class="text-center">
+            <p>&copy; @DateTime.Now.Year - Cửa hàng Sách Online</p>
+        </footer>
+    </div>
+
+    @Scripts.Render("~/bundles/jquery")
+    @Scripts.Render("~/bundles/bootstrap")
+    @RenderSection("scripts", required: false)
+</body>
+</html>

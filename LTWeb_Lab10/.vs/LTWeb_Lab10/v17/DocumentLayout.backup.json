@@ -1,0 +1,143 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Web DS\\LTWeb_Lab10\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{94C28442-C7EC-4BD6-AF8B-B970FFF0ABFD}|LTWeb_Lab10\\LTWeb_Lab10.csproj|d:\\web ds\\ltweb_lab10\\ltweb_lab10\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{94C28442-C7EC-4BD6-AF8B-B970FFF0ABFD}|LTWeb_Lab10\\LTWeb_Lab10.csproj|solutionrelative:ltweb_lab10\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{94C28442-C7EC-4BD6-AF8B-B970FFF0ABFD}|LTWeb_Lab10\\LTWeb_Lab10.csproj|d:\\web ds\\ltweb_lab10\\ltweb_lab10\\views\\home\\thongbaothanhcong.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{94C28442-C7EC-4BD6-AF8B-B970FFF0ABFD}|LTWeb_Lab10\\LTWeb_Lab10.csproj|solutionrelative:ltweb_lab10\\views\\home\\thongbaothanhcong.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{94C28442-C7EC-4BD6-AF8B-B970FFF0ABFD}|LTWeb_Lab10\\LTWeb_Lab10.csproj|d:\\web ds\\ltweb_lab10\\ltweb_lab10\\views\\home\\thanhtoan.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{94C28442-C7EC-4BD6-AF8B-B970FFF0ABFD}|LTWeb_Lab10\\LTWeb_Lab10.csproj|solutionrelative:ltweb_lab10\\views\\home\\thanhtoan.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{94C28442-C7EC-4BD6-AF8B-B970FFF0ABFD}|LTWeb_Lab10\\LTWeb_Lab10.csproj|d:\\web ds\\ltweb_lab10\\ltweb_lab10\\views\\home\\xemgiohang.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{94C28442-C7EC-4BD6-AF8B-B970FFF0ABFD}|LTWeb_Lab10\\LTWeb_Lab10.csproj|solutionrelative:ltweb_lab10\\views\\home\\xemgiohang.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{94C28442-C7EC-4BD6-AF8B-B970FFF0ABFD}|LTWeb_Lab10\\LTWeb_Lab10.csproj|d:\\web ds\\ltweb_lab10\\ltweb_lab10\\views\\home\\dangnhap.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{94C28442-C7EC-4BD6-AF8B-B970FFF0ABFD}|LTWeb_Lab10\\LTWeb_Lab10.csproj|solutionrelative:ltweb_lab10\\views\\home\\dangnhap.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{94C28442-C7EC-4BD6-AF8B-B970FFF0ABFD}|LTWeb_Lab10\\LTWeb_Lab10.csproj|d:\\web ds\\ltweb_lab10\\ltweb_lab10\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{94C28442-C7EC-4BD6-AF8B-B970FFF0ABFD}|LTWeb_Lab10\\LTWeb_Lab10.csproj|solutionrelative:ltweb_lab10\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{94C28442-C7EC-4BD6-AF8B-B970FFF0ABFD}|LTWeb_Lab10\\LTWeb_Lab10.csproj|d:\\web ds\\ltweb_lab10\\ltweb_lab10\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{94C28442-C7EC-4BD6-AF8B-B970FFF0ABFD}|LTWeb_Lab10\\LTWeb_Lab10.csproj|solutionrelative:ltweb_lab10\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ThongBaoThanhCong.cshtml",
+              "DocumentMoniker": "D:\\Web DS\\LTWeb_Lab10\\LTWeb_Lab10\\Views\\Home\\ThongBaoThanhCong.cshtml",
+              "RelativeDocumentMoniker": "LTWeb_Lab10\\Views\\Home\\ThongBaoThanhCong.cshtml",
+              "ToolTip": "D:\\Web DS\\LTWeb_Lab10\\LTWeb_Lab10\\Views\\Home\\ThongBaoThanhCong.cshtml",
+              "RelativeToolTip": "LTWeb_Lab10\\Views\\Home\\ThongBaoThanhCong.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-07T15:36:49.109Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ThanhToan.cshtml",
+              "DocumentMoniker": "D:\\Web DS\\LTWeb_Lab10\\LTWeb_Lab10\\Views\\Home\\ThanhToan.cshtml",
+              "RelativeDocumentMoniker": "LTWeb_Lab10\\Views\\Home\\ThanhToan.cshtml",
+              "ToolTip": "D:\\Web DS\\LTWeb_Lab10\\LTWeb_Lab10\\Views\\Home\\ThanhToan.cshtml",
+              "RelativeToolTip": "LTWeb_Lab10\\Views\\Home\\ThanhToan.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-07T15:32:31.056Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "XemGioHang.cshtml",
+              "DocumentMoniker": "D:\\Web DS\\LTWeb_Lab10\\LTWeb_Lab10\\Views\\Home\\XemGioHang.cshtml",
+              "RelativeDocumentMoniker": "LTWeb_Lab10\\Views\\Home\\XemGioHang.cshtml",
+              "ToolTip": "D:\\Web DS\\LTWeb_Lab10\\LTWeb_Lab10\\Views\\Home\\XemGioHang.cshtml",
+              "RelativeToolTip": "LTWeb_Lab10\\Views\\Home\\XemGioHang.cshtml",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAAADMAAABhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-07T15:15:34.613Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "DangNhap.cshtml",
+              "DocumentMoniker": "D:\\Web DS\\LTWeb_Lab10\\LTWeb_Lab10\\Views\\Home\\DangNhap.cshtml",
+              "RelativeDocumentMoniker": "LTWeb_Lab10\\Views\\Home\\DangNhap.cshtml",
+              "ToolTip": "D:\\Web DS\\LTWeb_Lab10\\LTWeb_Lab10\\Views\\Home\\DangNhap.cshtml",
+              "RelativeToolTip": "LTWeb_Lab10\\Views\\Home\\DangNhap.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-07T14:32:42.407Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\Web DS\\LTWeb_Lab10\\LTWeb_Lab10\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "LTWeb_Lab10\\Views\\Home\\Index.cshtml",
+              "ToolTip": "D:\\Web DS\\LTWeb_Lab10\\LTWeb_Lab10\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "LTWeb_Lab10\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAABIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-07T14:16:42.52Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "D:\\Web DS\\LTWeb_Lab10\\LTWeb_Lab10\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "LTWeb_Lab10\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "D:\\Web DS\\LTWeb_Lab10\\LTWeb_Lab10\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "LTWeb_Lab10\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAqwDQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-07T14:13:31.973Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "D:\\Web DS\\LTWeb_Lab10\\LTWeb_Lab10\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "LTWeb_Lab10\\Controllers\\HomeController.cs",
+              "ToolTip": "D:\\Web DS\\LTWeb_Lab10\\LTWeb_Lab10\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "LTWeb_Lab10\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAGMAAAAAAAAAAAAYwH4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-07T14:03:48.256Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

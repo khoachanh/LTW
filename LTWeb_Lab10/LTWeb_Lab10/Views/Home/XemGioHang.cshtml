@@ -1,0 +1,54 @@
+﻿@model LTWeb_Lab10.Models.GioHang
+@{
+    ViewBag.Title = "XemGioHang";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+<h2>Thông tin giỏ hàng đã chọn</h2>
+
+@if (Model.lst.Count == 0)
+{
+    <p>Giỏ hàng trống!</p>
+}
+else
+{
+    <table class="table table-bordered">
+        <tr>
+            <th>Mã sản phẩm</th>
+            <th>Tên sản phẩm</th>
+            <th>Ảnh</th>
+            <th>Số lượng</th>
+            <th>Đơn giá</th>
+            <th>Thành tiền</th>
+            <th>Thao tác</th>
+        </tr>
+
+        @foreach (var item in Model.lst)
+        {
+            <tr>
+                <td>@item.iMaSP</td>
+                <td>@item.sTenSP</td>
+                <td>
+                    <img src="~/Content/Images/@item.sAnh" width="80" height="80" />
+                </td>
+                <td>@item.iSoLuong</td>
+                <td>@item.dDonGia.ToString("N0")</td>
+                <td>@item.ThanhTien.ToString("N0")</td>
+                <td>
+                    @Html.ActionLink("Xem chi tiết", "Detail", "Home", new { maSP = item.iMaSP }, new { @class = "btn btn-danger btn-sm" })
+                    @Html.ActionLink("Xóa", "XoaGioHang", "Home", new { maSP = item.iMaSP }, new { @class = "btn btn-danger btn-sm" })
+                    @Html.ActionLink("Sửa", "SuaGioHang", "Home", new { maSP = item.iMaSP }, new { @class = "btn btn-danger btn-sm" })
+                </td>
+            </tr>
+        }
+
+        <tr>
+            <td colspan="5" class="text-right"><strong>Tổng cộng:</strong></td>
+            <td>@Model.TongThanhTien().ToString("N0")</td>
+            <td></td>
+        </tr>
+    </table>
+
+    @Html.ActionLink("Tiếp tục mua hàng", "Index", "Home", null, new { @class = "btn btn-primary" })
+    @Html.ActionLink("Thanh toán", "ThanhToan", "Home", null, new { @class = "btn btn-success" })
+
+}

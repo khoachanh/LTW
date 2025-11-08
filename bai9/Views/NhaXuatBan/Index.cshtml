@@ -1,0 +1,9 @@
+﻿@model IEnumerable<bai9.Models.NhaXuatBan>
+<ul class="list-group">
+    @foreach (var nxb in Model)
+    {
+        <li class="list-group-item">
+            @Html.ActionLink(nxb.TenNXB, "SachTheoNXB", "NhaXuatBan", new { MaNXB = nxb.MaNXB }, null)
+        </li>
+    }
+</ul>

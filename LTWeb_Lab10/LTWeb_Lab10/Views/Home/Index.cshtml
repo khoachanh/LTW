@@ -1,0 +1,37 @@
+﻿@model IEnumerable<LTWeb_Lab10.Models.tblSanPham>
+@{
+    ViewBag.Title = "Trang chủ";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<h2 class="text-center my-4">📚 Danh sách Sách</h2>
+
+<div class="row">
+    @foreach (var item in Model)
+    {
+        <div class="col-md-3 mb-4">
+            <div class="card h-100 shadow-sm border-0 text-center">
+
+                <img src="~/Content/Images/@item.HinhAnh" alt="@item.TenSP"
+                     class="card-img-top" style="height:250px;object-fit:cover;" />
+
+                <div class="card-body">
+                    <h5 class="card-title text-primary">@item.TenSP</h5>
+                </div>
+
+                <div class="card-body pt-0">
+                    <p class="fw-bold text-danger fs-5 mb-2">
+                        @item.DonGia.ToString("N0") đ
+                    </p>
+                </div>
+
+                <div class="card-footer bg-white border-0">
+                    <div class="d-flex justify-content-center">
+                        <a href="@Url.Action("ThemMatHang", "Home", new { msp = item.MaSP })"
+                           class="btn btn-sm btn-success w-75">Chọn mua</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    }
+</div>

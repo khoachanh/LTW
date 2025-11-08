@@ -1,0 +1,66 @@
+﻿@{
+    ViewBag.Title = "Thanh toán";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+    var kh = ViewBag.KhachHang as LTWeb_Lab10.Models.tblKhachHang;
+    var gh = ViewBag.GioHang as LTWeb_Lab10.Models.GioHang;
+}
+
+<h2 class="text-center mb-4">Thông tin đặt hàng</h2>
+
+<form action="/Home/TaoDonDatHang" method="post" style="max-width: 600px; margin: auto;">
+    <table class="table table-bordered">
+        <tr>
+            <td>Họ tên:</td>
+            <td>@kh.TenKH</td>
+        </tr>
+        <tr>
+            <td>Địa chỉ:</td>
+            <td>@kh.DiaChi</td>
+        </tr>
+        <tr>
+            <td>Điện thoại:</td>
+            <td>@kh.SoDienThoai</td>
+        </tr>
+        <tr>
+            <td>Ngày đặt:</td>
+            <td>@DateTime.Now.ToShortDateString()</td>
+        </tr>
+        <tr>
+            <td>Ngày giao:</td>
+            <td><input type="date" name="txtDate" class="form-control" required /></td>
+        </tr>
+        <tr>
+            <td colspan="2" class="text-center">
+                <input type="submit" value="Đồng ý đặt hàng" class="btn btn-success" />
+                @Html.ActionLink("Quay lại giỏ hàng", "GioHang", "Home", null, new { @class = "btn btn-secondary" })
+            </td>
+        </tr>
+    </table>
+</form>
+
+<hr />
+
+<h3>Giỏ hàng của bạn</h3>
+<table class="table table-striped">
+    <tr>
+        <th>Mã SP</th>
+        <th>Tên SP</th>
+        <th>Số lượng</th>
+        <th>Đơn giá</th>
+        <th>Thành tiền</th>
+    </tr>
+    @foreach (var item in gh.lst)
+    {
+        <tr>
+            <td>@item.iMaSP</td>
+            <td>@item.sTenSP</td>
+            <td>@item.iSoLuong</td>
+            <td>@item.dDonGia.ToString("N0")</td>
+            <td>@item.ThanhTien.ToString("N0")</td>
+        </tr>
+    }
+    <tr>
+        <td colspan="4" class="text-right"><strong>Tổng cộng:</strong></td>
+        <td><strong>@gh.TongThanhTien().ToString("N0")</strong></td>
+    </tr>
+</table>

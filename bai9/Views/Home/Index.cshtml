@@ -1,0 +1,45 @@
+﻿@model List<bai9.Models.Sach>
+@{
+    ViewBag.Title = "Danh sách sách";
+}
+
+<div class="container mt-3">
+    <div class="row">
+        <!-- Cột trái: chỉ 2 card -->
+        <aside class="col-md-3">
+            <div class="card mb-3">
+                <div class="card-header bg-danger text-white fw-bold">Danh mục chủ đề</div>
+                <div class="card-body p-2">
+                    @Html.Action("ChuDe", "Home")
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="card-header bg-danger text-white fw-bold">Nhà xuất bản</div>
+                <div class="card-body p-2">
+                    @Html.Action("Index", "NhaXuatBan")
+                </div>
+            </div>
+        </aside>
+
+        <!-- Cột phải: danh sách sách -->
+        <main class="col-md-9">
+            <h3 class="text-primary mb-4">Danh mục sách</h3>
+            <div class="row">
+                @foreach (var item in Model)
+                {
+                    <div class="col-md-4 text-center mb-4">
+                        <div class="card shadow-sm">
+                            <img src="~/Content/images/@item.AnhBia" class="card-img-top" height="220" />
+                            <div class="card-body">
+                                <h6 class="card-title text-dark">@item.TenSach</h6>
+                                <p class="text-muted">Giá: <b>@String.Format("{0:0,0}", item.DonGia) VNĐ</b></p>
+                                @Html.ActionLink("Xem chi tiết", "ChiTiet", new { id = item.MaSach }, new { @class = "btn btn-warning btn-sm" })
+                            </div>
+                        </div>
+                    </div>
+                }
+            </div>
+        </main>
+    </div>
+</div>
